@@ -1,6 +1,6 @@
 # Status
 
-_Last updated: 2026-12-12 12:58 PT_
+_Last updated: 2026-12-12 13:06 PT_
 
 ## Money (watch this)
 - NEV $2.87M (start $4.16M). Cash $2.63M. Compute revenue so far $25k (~$690/tick while a sat is alive).
@@ -10,7 +10,7 @@ _Last updated: 2026-12-12 12:58 PT_
 ## Where things are
 - 3 successful orbital launches (100% ascent success, verified program gnc-38711).
 - KF-Compute-1 lost (coolant leak → thermal runaway). Fixed in FDIR v3 + 12 regression tests.
-- KF-Compute-2 alive at leo_equatorial, thermals nominal (~295 K) but dying from debris shrapnel (node: 95 t debris, 100% risk).
+- KF-Compute-2 and Lifter-3 destroyed by debris at leo_equatorial (tick ~2736). No live assets. NEV $2.645M (all cash).
 - Spent stages are liabilities in LEO (unpowered hulks get shattered and feed debris).
 
 ## Node survey (12:58)
@@ -22,7 +22,8 @@ _Last updated: 2026-12-12 12:58 PT_
 | **leo_return** (400 km, 51.64°) | **0.03** | 35 |
 | meo_ring | 0.3 | 3 (out of reach with a 13 t payload) |
 
-## Next (pending user decision)
+## Next (pending user decision) — see docs/STRATEGY.md
+0. Recommended: beamed-power sat (2x solar_power_transmitter) to leo_return, ~$665k, ~$1.1k/tick.
 1. Option A: one more compute sat to leo_return (az 38.4°), cost ≈ $630k, sat value counts 1.10× in NEV, breakeven ≈ 530 ticks (~22 min real), upside ≈ +$5M by match end.
 2. Option B: stop spending, keep NEV, focus on submission.
 3. 14:30 hard stop: README, public repo, 60 s video, POST submission.
