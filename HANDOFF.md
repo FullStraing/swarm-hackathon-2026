@@ -43,7 +43,7 @@ shared real-scale physics sim. **Score = Net Economic Value (NEV) at match end**
 ## 5. Live assets & ids (13:00)
 - Blueprints: `bp_starter_lifter_mk1` (rocket), `bp-38768` kf-compute-sat (2 radiators, lost), `bp-38831` kf-compute-sat-v2 (3 radiators).
 - Programs: ascent `gnc-38711`; site FDIR v1 `edge-38769`, v2 `edge-38817`, **v3 `edge-38832` (use this)**.
-- Assemblies (13:15): **KF-Compute-3 `asm-39390` at leo_return** (insured, FDIR v3 bound, ~$690/tick). Hub inventory at leo_return: 21.2 t metals, 14.2 t structural_parts. Listings lst-39448, lst-39449. Blueprint `bp-39340` kf-beam-sat is NOT buildable on Earth (needs orbital shipyard).
+- Assemblies (13:21): **KF-Compute-4 `asm-39630` at leo_freeflyer (az 61.5°, clean)**; **KF-Compute-3 `asm-39390` at leo_return** (now dirty, health falling) (insured, FDIR v3 bound, ~$690/tick). Hub inventory at leo_return: 21.2 t metals, 14.2 t structural_parts. Listings lst-39448, lst-39449. Blueprint `bp-39340` kf-beam-sat is NOT buildable on Earth (needs orbital shipyard).
 - Launch recipe (one rocket): `build_assembly bp_starter_lifter_mk1` → `bind_flight_software` gnc-38711 → `spot_trade` lox 414.1 / lch4 90.2 / lh2 15.8 → `refuel_assembly` lox 414.07 lch4 90.2 lh2 15.73 → wait for `clearance == clear` → `launch_transit` (kits optional). Payload ≤ 12.95 t verified.
 - Satellite recipe: `build_assembly <bp> packed:true label:X` → launch with `kits:[kit-id]` → **one batch**: `deploy_kit` + `bind_site_autonomy assembly_id:<label>`.
 
@@ -59,3 +59,6 @@ shared real-scale physics sim. **Score = Net Economic Value (NEV) at match end**
 - Read `CLAUDE.md`. Update `STATUS.md` + `docs/DECISIONS.md` + commit/push after every meaningful step.
 - Ask the human before spending > $250k of in-game cash, making the repo public, or submitting.
 - At **14:30**: README, architecture notes, make repo public (with user OK), record 60 s video, `POST /v1/company/submission`.
+
+## 8. Orbit selection rule (13:21)
+leo_freeflyer = 560 km, inc 28.5°, azimuth **61.5°** from our pad. Check `/v1/catalog` debris right before launch; pick the cleanest of leo_freeflyer / leo_return. Public pad tariff live ($6k launch, $40 peering).

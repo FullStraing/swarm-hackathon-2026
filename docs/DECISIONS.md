@@ -11,3 +11,6 @@
 | 13:10 | Beamed sat impossible from Earth → insured compute sat v2 to leo_return | solar_power_transmitter needs orbital shipyard + off-Earth BOM; rocket was already fueled |
 | 13:12 | Scrap spent stages immediately after deploy | Unmanaged stages become debris; scrap yields metals counted in NEV |
 | 13:14 | Wait ~150 ticks of survival before buying a second sat | Prove leo_return survivability before spending another ~$630k |
+| 13:16 | Survey debris before every launch; pick the cleanest reachable shell | leo_return turned dirty within 10 min; debris moves |
+| 13:18 | Second sat to leo_freeflyer (az 61.5°), not leo_return | 0.31 t debris / 8% risk vs 12 t / 65% |
+| 13:21 | Keep ≥ $1.2M cash reserve; next sat only after Compute-4 survives ~100 ticks | user: "максимум, но без глупых поступков" |

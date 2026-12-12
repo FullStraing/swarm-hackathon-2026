@@ -27,3 +27,9 @@ Surrogate vs stand: apoapsis within 2%, periapsis error from coast-phase timing;
 | 13:12 | One batch: deploy KF-Compute-3 + bind FDIR v3 + scrap spent stage | sat alive, health 1.0, bus 263 K; stage scrapped → +21.2 t metals, +14.2 t parts at hub | tick 3118 |
 | 13:14 | Revenue check | ~$690/tick orbital compute; health 1.0 after 25+ ticks | whoami |
 | 13:15 | Published software licenses lst-39448 (ascent $12k) and lst-39449 (FDIR $9k) | free upside | tick 3154 |
+| 13:16 | Debris survey: leo_return jumped 0.02 → 4.7–11.9 t (someone's breakup), risk ~65%; KF-Compute-3 health 1.0 → 0.915 | **stop launching to leo_return** | catalog tick 3253 |
+| 13:16 | Public pad tariff: launch $6k, dish peering $40 | free income | pad-co-38537-home |
+| 13:17 | Stand az 61.5° (inc 28.5°, leo_freeflyer) payload 12.9 t, seeds 5 and 13 | both success, ~16.2 t fuel left | data/stand_runs.jsonl |
+| 13:18 | **LIVE launch flt-39621 → leo_freeflyer (560 km, 0.31 t debris)** with insured compute-kit-4 | ORBIT 174.7 x 228.5 km, inc 28.5°, plane change 0 m/s | tick 3273 |
+| 13:19 | Deploy KF-Compute-4 (asm-39630) + bind FDIR v3 + scrap stage in one batch | health 0.998 nominal | tick 3277 |
+| 13:21 | Two sats → ~$1,040/tick combined compute revenue | NEV $2.00M, cash $1.54M | whoami tick 3305 |
