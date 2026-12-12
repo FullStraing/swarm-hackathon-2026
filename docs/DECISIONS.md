@@ -19,3 +19,6 @@
 | 13:37 | Pause compute launches | price $185 → $149 in 15 min; marginal sat ≈ $460/tick |
 | 13:42 | Drop zero-g biopharma lane for now | With the 13 t Starter Lifter a full cycle (shipyard + feedstock + capsule launches) nets ≈ $0; capsule bp-40054 + flight/reentry.py stay verified for later |
 | 13:42 | ops/autopilot.py: reinvest into compute sats while price ≥ $120, cash ≥ $1.025M, ≥10 min apart, max 6 | company keeps compounding after 15:00 without a human |
+| 13:50 | Refined_rare arbitrage attempt failed (Earth won't sell space commodities); fueled rocket reused for KF-Compute-7 | don't strand a fueled rocket; script now aborts on any failed receipt |
+| 13:54 | launch_sat.py: unique labels + idempotency keys per launch | label/key reuse would mis-bind FDIR or dedup a launch |
+| 13:55 | Publish launch_rideshare at $32k/t | free upside; rivals charge $26–45k/t |

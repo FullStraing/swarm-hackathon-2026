@@ -8,6 +8,7 @@ _Last updated: 2026-12-12 13:21 PT_
 - Rule from now on: no launch unless the destination node is survivable (debris < 1 t) and the payload FDIR passed the stand.
 
 ## Where things are
+- 13:55: 4 sats at leo_freeflyer, $1,424/tick, NEV $1.67M, cash $0.70M, compute price ~$100 (autopilot holding at <$120). Rideshare listing lst-41598. See docs/STRATEGY.md update.
 - 13:42: Reentry capsule verified on stand (5/6, $12k). Zero-g lane parked (unprofitable with Starter Lifter). Autopilot written (ops/autopilot.py), pending user OK to run unattended.
 - 13:37: 4 sats (Compute-4/5/6 at leo_freeflyer healthy, Compute-3 at leo_return 0.52). Revenue $1,856/tick. NEV $1.43M, cash $0.58M. Compute price $149 and falling → paused. Reentry-capsule agent running (zero-g biopharma lane).
 - 13:21: 2 sats earning ~$1,040/tick: KF-Compute-4 at leo_freeflyer (healthy), KF-Compute-3 at leo_return (debris 12 t, health 0.915). NEV $2.00M, cash $1.54M. Next sat only if freeflyer stays clean ~100 ticks.

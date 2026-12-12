@@ -53,3 +53,25 @@ poll and bid only on comms/power SLAs we can meet. Bond 10% escrowed (NEV-neutra
 Public repo + 60 s video (shot list in `docs/research/web.md`: live NEV → swarm roles → evidence gate → failure
 → fix with tests → result) + architecture notes. Competitor repos for comparison: oneyearhackathon/ARC,
 rishabhcli/rocketx, PhongCT1105/microsoft-hackathon.
+
+
+## Update 13:55 PT (tick ~4120) — what changed and how to earn more
+**State:** 4 compute sats at leo_freeflyer (health 0.98–1.0), revenue **$1,424/tick**, NEV $1.67M, cash $0.70M, rank ~69.
+KF-Compute-3 shattered at leo_return (tick 3887, debris) — insured. 9/9 orbits in a row.
+
+**Market moved against compute:** world supply 367 → 778 PFLOP (7.4× demand), price $185 → ~$100.
+Everyone piled into the same lane. Beamed energy is crowding too (price $214, saturation 1.9).
+
+**Ideas checked and rejected (with evidence):**
+| Idea | Why not |
+|---|---|
+| Ship refined_rare Earth → orbit for Ad Astra's $120k/t bid | Earth spot market refuses to sell refined_rare (must be mined/fabricated off-Earth). Cost us one fueled rocket, reused for KF-Compute-7. |
+| Zero-g biopharma (0 supply, $242k/t) | Shipyard + feedstock + capsule launches net ≈ $0 with a 13 t rocket; capsule bp-40054 verified on stand for later |
+| water_ice to Albion at $10k/t | Launch cost ≈ $23–29k/t |
+| Sell scrap stockpiles (42 t metals, 28 t parts in orbit) | Bids ($1.2–3k/t) are below NEV valuation |
+
+**What we do now:**
+1. Autopilot reinvests in compute sats only while price ≥ $120 (currently holding).
+2. Sell our launches: listing lst-41598, $32k/t to LEO (our net cost ≈ $23k/t after scrap credit).
+3. Software listings lst-39448 / lst-39449, public pad tariff.
+4. Biggest remaining lever for the prize is the **judged submission** (process, verification, durability).

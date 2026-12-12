@@ -30,13 +30,17 @@ def pick_orbit():
 
 
 def created(receipts, prefix):
+    """Return the first created id with prefix; abort if any receipt in the batch failed."""
+    found = None
     for r in receipts:
         d = r.get("data") or {}
         print(json.dumps(d)[:220])
+        if r.get("kind") == "action_receipt" and d.get("ok") is False:
+            sys.exit(f"ABORT: action failed: {d.get('summary', '')[:200]}")
         cid = str(d.get("created_id") or "")
-        if cid.startswith(prefix):
-            return cid
-    return None
+        if found is None and cid.startswith(prefix):
+            found = cid
+    return found
 
 
 def wait_clear(max_wait_s=150):
@@ -59,38 +63,39 @@ def wait_arrival(asm, node, timeout_s=240):
 
 
 def main(n, reserve):
+    tag = f"{n}-{int(time.time()) % 100000}"  # unique labels: bind-by-label must never hit an old asset
     node = pick_orbit()
     if not node:
         sys.exit("ABORT: no clean orbit")
     cash = get("/v1/company/whoami")["cash_usd"]
     if cash - EST_COST_USD < reserve:
         sys.exit(f"ABORT: cash {cash:.0f} - cost would break reserve {reserve:.0f}")
-    batch = [{"kind": "build_assembly", "blueprint_id": "bp_starter_lifter_mk1", "node_id": "earth", "label": f"Lifter-{n}"}]
+    batch = [{"kind": "build_assembly", "blueprint_id": "bp_starter_lifter_mk1", "node_id": "earth", "label": f"Lifter-{tag}"}]
     batch += [{"kind": "spot_trade", "node_id": "earth", "commodity": c, "delta_tonnes": t} for c, t in FUEL.items()]
-    rec = submit_and_wait(batch, f"kf-l{n}-build")
+    rec = submit_and_wait(batch, f"kf-l{tag}-build")
     asm = created(rec, "asm-")
     rec = submit_and_wait([{"kind": "build_assembly", "blueprint_id": SAT_BLUEPRINT, "node_id": "earth",
-                            "packed": True, "label": f"compute-kit-{n}", "insured": True}], f"kf-k{n}-build")
+                            "packed": True, "label": f"compute-kit-{tag}", "insured": True}], f"kf-k{tag}-build")
     kit = created(rec, "kit-")
     if not (asm and kit):
         sys.exit(f"ABORT: asm={asm} kit={kit}")
     submit_and_wait([
         {"kind": "bind_flight_software", "assembly_id": asm, "phase": "ascent", "program_id": ASCENT_GNC},
         {"kind": "refuel_assembly", "assembly_id": asm, "lox_tonnes": 414.07, "lch4_tonnes": 90.2, "lh2_tonnes": 15.73},
-    ], f"kf-l{n}-fuel")
+    ], f"kf-l{tag}-fuel")
     wait_clear()
     rec = submit_and_wait([{"kind": "launch_transit", "assembly_id": asm, "destination_node": node,
                             "launch_azimuth_deg": ORBITS[node], "kits": [kit], "weather_override": False}],
-                          f"kf-l{n}-launch", timeout_s=40)
+                          f"kf-l{tag}-launch", timeout_s=40)
     created(rec, "trn-")
     if not wait_arrival(asm, node):
         sys.exit("WARN: not arrived; deploy manually")
-    label = f"KF-Compute-{n}"
+    label = f"KF-Compute-{tag}"
     rec = submit_and_wait([
         {"kind": "deploy_kit", "kit_id": kit, "label": label},
         {"kind": "bind_site_autonomy", "assembly_id": label, "program_id": SITE_FDIR},
         {"kind": "scrap_assembly", "assembly_id": asm},
-    ], f"kf-d{n}")
+    ], f"kf-d{tag}")
     sat = created(rec, "asm-")
     print(json.dumps({"n": n, "node": node, "rocket": asm, "kit": kit, "sat": sat}))
 
