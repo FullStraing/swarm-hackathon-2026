@@ -20,7 +20,7 @@ Durability: the server keeps 32 ticks, so an ingestor archives every packet to S
 
 Economy loop: compute satellites at the cleanest shell chosen from live debris data; a reinvestment autopilot launches more only while price ≥ $120, cash ≥ reserve, orbit clean; spent stages scrapped into metals to avoid Kessler debris. Also selling software licenses, pad access and rideshare launches.
 
-Honest failures: early sats lost to a leaked coolant loop and to debris at leo_equatorial; an Earth→orbit refined_rare arbitrage failed (Earth won't sell it), the fueled rocket was reused. Zero-g manufacturing was modelled and rejected on unit economics with a 13 t rocket, though the return capsule passed the reentry stand.
+Honest failures: at ~14:05 a Kessler cascade at leo_freeflyer (debris 0.1 → 31 t) destroyed all 4 earning sats despite FDIR conjunction dodges, so the autopilot was stopped; early sats lost to a leaked coolant loop and to debris at leo_equatorial; an Earth→orbit refined_rare arbitrage failed (Earth won't sell it), the fueled rocket was reused. Zero-g manufacturing was modelled and rejected on unit economics with a 13 t rocket, though the return capsule passed the reentry stand.
 
 ## 60-second video script (screen recording, captions, no slides)
 | Time | Show | Say / caption |
