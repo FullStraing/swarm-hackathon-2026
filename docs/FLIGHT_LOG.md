@@ -33,3 +33,6 @@ Surrogate vs stand: apoapsis within 2%, periapsis error from coast-phase timing;
 | 13:18 | **LIVE launch flt-39621 → leo_freeflyer (560 km, 0.31 t debris)** with insured compute-kit-4 | ORBIT 174.7 x 228.5 km, inc 28.5°, plane change 0 m/s | tick 3273 |
 | 13:19 | Deploy KF-Compute-4 (asm-39630) + bind FDIR v3 + scrap stage in one batch | health 0.998 nominal | tick 3277 |
 | 13:21 | Two sats → ~$1,040/tick combined compute revenue | NEV $2.00M, cash $1.54M | whoami tick 3305 |
+| 13:31 | ops/launch_sat.py (guarded one-shot: clean-orbit pick, reserve check, deploy+bind+scrap) | **LIVE flt-40050 → leo_freeflyer, KF-Compute-5 (asm-40062)** | tick 3482 |
+| 13:34 | **LIVE flt-40115 → leo_freeflyer, KF-Compute-6 (asm-40136)** | 8/8 orbits in a row | tick 3503 |
+| 13:37 | 4 sats, revenue $1,856/tick; compute price fell to $149 (saturation 4.85) | stop adding compute; KF-Compute-3 at leo_return health 0.52 (16 t debris) | whoami |

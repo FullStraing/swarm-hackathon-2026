@@ -14,3 +14,6 @@
 | 13:16 | Survey debris before every launch; pick the cleanest reachable shell | leo_return turned dirty within 10 min; debris moves |
 | 13:18 | Second sat to leo_freeflyer (az 61.5°), not leo_return | 0.31 t debris / 8% risk vs 12 t / 65% |
 | 13:21 | Keep ≥ $1.2M cash reserve; next sat only after Compute-4 survives ~100 ticks | user: "максимум, но без глупых поступков" |
+| 13:28 | User: take more risk for big upside → reserve lowered to $400k, 2 more compute sats | each live sat ≈ +$3M over the match at current prices |
+| 13:28 | Zero-g biopharma (7x input value, 0 supply) explored via reentry-engineer subagent, stand-only | 5+ unproven steps; verify before spending |
+| 13:37 | Pause compute launches | price $185 → $149 in 15 min; marginal sat ≈ $460/tick |

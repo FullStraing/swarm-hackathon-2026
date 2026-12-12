@@ -62,3 +62,6 @@ shared real-scale physics sim. **Score = Net Economic Value (NEV) at match end**
 
 ## 8. Orbit selection rule (13:21)
 leo_freeflyer = 560 km, inc 28.5°, azimuth **61.5°** from our pad. Check `/v1/catalog` debris right before launch; pick the cleanest of leo_freeflyer / leo_return. Public pad tariff live ($6k launch, $40 peering).
+
+## 9. Fleet (13:37)
+KF-Compute-4 asm-39630, KF-Compute-5 asm-40062, KF-Compute-6 asm-40136 (all leo_freeflyer, FDIR edge-38832); KF-Compute-3 asm-39390 (leo_return, damaged). Launch another: `python3 ops/launch_sat.py <n> <reserve_usd>`.
