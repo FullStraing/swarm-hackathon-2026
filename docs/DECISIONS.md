@@ -17,3 +17,5 @@
 | 13:28 | User: take more risk for big upside → reserve lowered to $400k, 2 more compute sats | each live sat ≈ +$3M over the match at current prices |
 | 13:28 | Zero-g biopharma (7x input value, 0 supply) explored via reentry-engineer subagent, stand-only | 5+ unproven steps; verify before spending |
 | 13:37 | Pause compute launches | price $185 → $149 in 15 min; marginal sat ≈ $460/tick |
+| 13:42 | Drop zero-g biopharma lane for now | With the 13 t Starter Lifter a full cycle (shipyard + feedstock + capsule launches) nets ≈ $0; capsule bp-40054 + flight/reentry.py stay verified for later |
+| 13:42 | ops/autopilot.py: reinvest into compute sats while price ≥ $120, cash ≥ $1.025M, ≥10 min apart, max 6 | company keeps compounding after 15:00 without a human |
