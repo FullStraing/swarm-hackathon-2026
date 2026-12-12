@@ -7,3 +7,7 @@
 | 12:22 | LLMs write and verify controllers; deterministic code flies | Sim is real-time physics; LLM latency is seconds |
 | 12:22 | Priority order: orbit → return → industry | Score = how far the swarm gets; one working flight beats ten ideas |
 | 12:22 | Showcase: verifier gate + shared failure log + DI API rule enforcement + live dashboard | Matches organizer research (evidence-gated, shared archive, durability) and judges' values |
+| 13:07 | Pivot from compute to beamed energy | Compute price $185 (3.6x oversupplied), beamed $373 (44% loaded) |
+| 13:10 | Beamed sat impossible from Earth → insured compute sat v2 to leo_return | solar_power_transmitter needs orbital shipyard + off-Earth BOM; rocket was already fueled |
+| 13:12 | Scrap spent stages immediately after deploy | Unmanaged stages become debris; scrap yields metals counted in NEV |
+| 13:14 | Wait ~150 ticks of survival before buying a second sat | Prove leo_return survivability before spending another ~$630k |

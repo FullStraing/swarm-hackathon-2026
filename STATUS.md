@@ -1,6 +1,6 @@
 # Status
 
-_Last updated: 2026-12-12 13:06 PT_
+_Last updated: 2026-12-12 13:15 PT_
 
 ## Money (watch this)
 - NEV $2.87M (start $4.16M). Cash $2.63M. Compute revenue so far $25k (~$690/tick while a sat is alive).
@@ -8,6 +8,7 @@ _Last updated: 2026-12-12 13:06 PT_
 - Rule from now on: no launch unless the destination node is survivable (debris < 1 t) and the payload FDIR passed the stand.
 
 ## Where things are
+- 13:15: KF-Compute-3 alive at leo_return (health 1.0, ~$690/tick). NEV $2.28M, cash $2.03M. Breakeven ≈ 535 ticks (~22 min).
 - 3 successful orbital launches (100% ascent success, verified program gnc-38711).
 - KF-Compute-1 lost (coolant leak → thermal runaway). Fixed in FDIR v3 + 12 regression tests.
 - KF-Compute-2 and Lifter-3 destroyed by debris at leo_equatorial (tick ~2736). No live assets. NEV $2.645M (all cash).

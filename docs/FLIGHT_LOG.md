@@ -20,3 +20,10 @@ Surrogate vs stand: apoapsis within 2%, periapsis error from coast-phase timing;
 - 12 regression tests (`tests/test_compute_site.py`) written first (7 RED) → GREEN.
 - Autonomy stand v3: high_heat max 338 K / 0 overheat ticks (v1: 418 K), kessler_debris and orbital_conjunction survived at health 1.0.
 - Process fix: deploy_kit and bind_site_autonomy go in the SAME action batch so the satellite is never unmanaged; every spent stage gets an FDIR too.
+
+| 13:09 | Stand, az 38.36° (leo_return), payload 12.6 t, seed 3 | success 163.2 x 227.4 km, 15.1 t left | data/stand_runs.jsonl |
+| 13:10 | Tried beamed-power sat (2x solar_power_transmitter) | **rejected by server: requires an orbital shipyard + off-Earth materials** (refined_rare, zero_g_semiconductors) | receipt tick 3103 |
+| 13:11 | **LIVE launch flt-39378 → leo_return, az 38.4°, insured compute-kit-3** | ORBIT 182.2 x 229.6 km, inc 51.6° (plane change 0 m/s), 15.0 t left | tick 3112 |
+| 13:12 | One batch: deploy KF-Compute-3 + bind FDIR v3 + scrap spent stage | sat alive, health 1.0, bus 263 K; stage scrapped → +21.2 t metals, +14.2 t parts at hub | tick 3118 |
+| 13:14 | Revenue check | ~$690/tick orbital compute; health 1.0 after 25+ ticks | whoami |
+| 13:15 | Published software licenses lst-39448 (ascent $12k) and lst-39449 (FDIR $9k) | free upside | tick 3154 |

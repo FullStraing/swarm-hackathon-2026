@@ -43,7 +43,7 @@ shared real-scale physics sim. **Score = Net Economic Value (NEV) at match end**
 ## 5. Live assets & ids (13:00)
 - Blueprints: `bp_starter_lifter_mk1` (rocket), `bp-38768` kf-compute-sat (2 radiators, lost), `bp-38831` kf-compute-sat-v2 (3 radiators).
 - Programs: ascent `gnc-38711`; site FDIR v1 `edge-38769`, v2 `edge-38817`, **v3 `edge-38832` (use this)**.
-- Assemblies: Lifter-3 spent upper stage `asm-38833` at leo_equatorial (FDIR v3 bound, will likely be destroyed by debris). All compute sats destroyed.
+- Assemblies (13:15): **KF-Compute-3 `asm-39390` at leo_return** (insured, FDIR v3 bound, ~$690/tick). Hub inventory at leo_return: 21.2 t metals, 14.2 t structural_parts. Listings lst-39448, lst-39449. Blueprint `bp-39340` kf-beam-sat is NOT buildable on Earth (needs orbital shipyard).
 - Launch recipe (one rocket): `build_assembly bp_starter_lifter_mk1` → `bind_flight_software` gnc-38711 → `spot_trade` lox 414.1 / lch4 90.2 / lh2 15.8 → `refuel_assembly` lox 414.07 lch4 90.2 lh2 15.73 → wait for `clearance == clear` → `launch_transit` (kits optional). Payload ≤ 12.95 t verified.
 - Satellite recipe: `build_assembly <bp> packed:true label:X` → launch with `kits:[kit-id]` → **one batch**: `deploy_kit` + `bind_site_autonomy assembly_id:<label>`.
 
