@@ -65,3 +65,8 @@ leo_freeflyer = 560 km, inc 28.5°, azimuth **61.5°** from our pad. Check `/v1/
 
 ## 9. Fleet (13:37)
 KF-Compute-4 asm-39630, KF-Compute-5 asm-40062, KF-Compute-6 asm-40136 (all leo_freeflyer, FDIR edge-38832); KF-Compute-3 asm-39390 (leo_return, damaged). Launch another: `python3 ops/launch_sat.py <n> <reserve_usd>`.
+
+## 10. Background processes on the laptop (13:45)
+- `ops/ingestor.py` (telemetry archive) and `ops/autopilot.py 7` (reinvestment loop, decisions in `data/autopilot.jsonl`).
+- Stop the autopilot: `pkill -f ops/autopilot.py`. Restart: `nohup python3 ops/autopilot.py <next_sat_number> &`.
+- Limits in the file: reserve $400k, price >= $120, >= 10 min apart, max 6 new sats.
