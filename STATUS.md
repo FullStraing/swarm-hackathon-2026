@@ -29,3 +29,6 @@ _Last updated: 2026-12-12 13:21 PT_
 1. Option A: one more compute sat to leo_return (az 38.4°), cost ≈ $630k, sat value counts 1.10× in NEV, breakeven ≈ 530 ticks (~22 min real), upside ≈ +$5M by match end.
 2. Option B: stop spending, keep NEV, focus on submission.
 3. 14:30 hard stop: README, public repo, 60 s video, POST submission.
+
+## Reentry research (agent) - done
+- `bp-40054` kf-return-capsule-v1 + `flight/reentry.py` verified on stand (success on 5 of 6 runs; the failure was a mass over-chute-limit run, fixed by keeping total mass <= 14 t). See `docs/research/reentry.md`. Spent $12,000 on stand runs.
