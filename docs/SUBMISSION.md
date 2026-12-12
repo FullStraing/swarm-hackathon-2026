@@ -1,13 +1,13 @@
 # Submission kit (deadline 15:00 PT)
 
 ## Checklist
-- [ ] 14:30 refresh numbers (NEV, revenue/tick, sats, orbits) in README + notes below
-- [ ] code-reviewer pass on `ops/`, `flight/`; commit
-- [ ] **User OK** → make repo public: `gh repo edit FullStraing/swarm-hackathon-2026 --visibility public --accept-visibility-change-consequences`
-- [ ] Check no secrets in history: `git log -p | grep -n "sr-[A-Za-z0-9]\{8,\}"` must be empty
-- [ ] User records 60 s video (script below), uploads to YouTube (unlisted) / Loom, sends link
-- [ ] **User OK** → `POST /v1/company/submission` with repo URL, video URL, notes below
-- [ ] `GET /v1/company/submission` shows `complete: true`
+- [x] 14:30 refresh numbers (NEV, revenue/tick, sats, orbits) in README + notes below
+- [x] code-reviewer pass on `ops/`, `flight/`; commit
+- [x] **User OK** → make repo public: `gh repo edit FullStraing/swarm-hackathon-2026 --visibility public --accept-visibility-change-consequences`
+- [x] Check no secrets in history: `git log -p | grep -n "sr-[A-Za-z0-9]\{8,\}"` must be empty
+- [x] User records 60 s video (script below), uploads to YouTube (unlisted) / Loom, sends link
+- [x] **User OK** → `POST /v1/company/submission` with repo URL, video URL, notes below
+- [x] `GET /v1/company/submission` shows `complete: true`
 
 ## Architecture notes (≤ 2,000 chars — paste as `architecture_notes`)
 Kepler Forge: solo entry run by a Claude Code swarm. LLM agents never fly; they write, verify and promote deterministic controllers that run inside the sim's flight VM.

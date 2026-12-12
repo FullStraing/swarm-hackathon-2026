@@ -8,6 +8,7 @@ _Last updated: 2026-12-12 13:21 PT_
 - Rule from now on: no launch unless the destination node is survivable (debris < 1 t) and the payload FDIR passed the stand.
 
 ## Where things are
+- 14:50: **SUBMITTED** (complete: true). Repo public: https://github.com/FullStraing/swarm-hackathon-2026 · video https://youtu.be/pXtjiGx1hvQ · notes 1,882 chars. Finalist demos 16:30.
 - 14:45: Kessler cascade at leo_freeflyer (31 t debris) destroyed all 4 sats (ticks 4418–4528). Autopilot stopped. NEV $1.38M, cash $1.08M. Demo video rendered by video/make_video.py. Submitting.
 - 13:55: 4 sats at leo_freeflyer, $1,424/tick, NEV $1.67M, cash $0.70M, compute price ~$100 (autopilot holding at <$120). Rideshare listing lst-41598. See docs/STRATEGY.md update.
 - 13:42: Reentry capsule verified on stand (5/6, $12k). Zero-g lane parked (unprofitable with Starter Lifter). Autopilot written (ops/autopilot.py), pending user OK to run unattended.

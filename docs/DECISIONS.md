@@ -22,3 +22,4 @@
 | 13:50 | Refined_rare arbitrage attempt failed (Earth won't sell space commodities); fueled rocket reused for KF-Compute-7 | don't strand a fueled rocket; script now aborts on any failed receipt |
 | 13:54 | launch_sat.py: unique labels + idempotency keys per launch | label/key reuse would mis-bind FDIR or dedup a launch |
 | 13:55 | Publish launch_rideshare at $32k/t | free upside; rivals charge $26–45k/t |
+| 14:50 | Repo made public and submission posted (user sent video link) | deadline 15:00; history scanned: no tokens |
